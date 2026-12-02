@@ -26,7 +26,7 @@ author:
   avatar           : "Kessler.jpg" #TODO: Update this with the filename of your profile picture placed in /images/
   name             : "Benjamin Kessler"
   pronouns         : # example: "she/her"  
-  bio              : "Robotics & ML Engineer | Undergraduate Researcher @ UVA CRL | Autonomous Systems & Computer Vision"
+  bio              : "Robotics & AI Engineer | Graduate Researcher @ UVA CRL | Embodied AI & Robot Learning"
   location         : # Location
   employer         : # Employer
   uri              : # URL
@@ -73,7 +73,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : ben-kessler-1281ab28b # Username
+  linkedin         : ben-p-kessler # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
