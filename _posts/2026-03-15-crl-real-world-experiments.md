@@ -1,5 +1,5 @@
 ---
-title: 'Real-World Multi-Robot Experiments'
+title: 'VECTOR: Real-World Validation'
 date: 2026-03-15
 permalink: /posts/2026/03/crl-real-world-experiments/
 tags:
@@ -8,7 +8,9 @@ tags:
   - multi-agent systems
 ---
 
-As a research assistant in the UVA Collaborative Robotics Lab, I implemented the real-world validation for the experimental section of an IROS 2026 submission. I translated simulation pipelines into a real multi-robot system, built the full robotics software stack beneath the experiments, and conducted 40 physical trials across four task scenarios.
+As a researcher in the UVA Collaborative Robotics Lab, I implemented the real-world validation for VECTOR, an agentic task planning framework published at IROS 2026. I translated simulation pipelines into a real multi-robot system, built the full robotics software stack beneath the experiments, and conducted 40 physical trials across four task scenarios.
+
+> See the [VECTOR project page](https://vector-planning.github.io/) for more about the paper.
 
 ## Paper Summary
 
@@ -77,7 +79,7 @@ I implemented the state observer as a LangGraph agent. The core agent received a
 
 The agent was wrapped in a predicate-observer class that mapped PDDL predicates to natural-language scene questions. It iterated over the list of questions and constructed the symbolic predicates from the VLM responses. For example, the predicate `arm_empty(panda)` mapped to the question: *"Is the robot on the left not holding anything? Answer TRUE if the robot is not holding anything, and FALSE if it is holding an object."* In one trial, the VLM responded with value TRUE and reason: *"The left robot's gripper appears empty and open, with no object between the fingers or attached; objects (colored blocks) are on the table away from the gripper."*
 
-This system needed to be reliable enough to make many observations per experiment without failing. Each successful trial required upwards of 5 observations, each consisting of 12 predicates, totaling over 2,400 individual predictions across the 40 trials. Out of those 40 trials, the observer produced an incorrect observation only twice, resulting in a total of 4 incorrect predicates. In a separate offline evaluation, the state observer scored approximately 94% accuracy on predicate prediction.
+This system needed to be reliable enough to make many observations per experiment without failing. Each successful trial required upwards of 5 observations, each consisting of 12 predicates, totaling over 2,400 individual predictions across the 40 trials. Out of those 40 trials, the observer produced an incorrect observation only twice, resulting in a total of 4 incorrect predicates.
 
 ### CRL Franka Toolkit
 
